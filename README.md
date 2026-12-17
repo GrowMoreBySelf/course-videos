@@ -9,5 +9,9 @@ Videos for the video-app's courses, one folder per level. The app downloads each
 | ai-ml-level-2 | Level 2 · Python for professionals |
 | ai-ml-level-3 | Level 3 · Maths for ML, the intuitive way |
 | ai-ml-level-4 | Level 4 · Applied data science with Python |
+| ai-ml-level-5 | Level 5 · Machine learning |
+| ai-ml-level-6 | Level 6 · Deep learning |
+| ai-ml-level-7 | Level 7 · Generative AI and reinforcement learning |
+| ai-ml-level-8 | Level 8 · MLOps and capstone |
 
 `ai-ml-003-1.mp4` is lesson 3, part 1. The lesson titles and lengths are in the video-app's `assets/courses/courses.json`.
