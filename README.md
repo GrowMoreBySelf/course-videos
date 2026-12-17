@@ -15,3 +15,5 @@ Videos for the video-app's courses, one folder per level. The app downloads each
 | ai-ml-level-8 | Level 8 · MLOps and capstone |
 
 `ai-ml-003-1.mp4` is lesson 3, part 1. The lesson titles and lengths are in the video-app's `assets/courses/courses.json`.
+
+`ai-ml-003-hands-on.ipynb` is lesson 3's hands-on notebook. Learners download it in the app to run on a laptop.
