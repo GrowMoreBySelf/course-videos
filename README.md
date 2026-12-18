@@ -16,4 +16,4 @@ Videos for the video-app's courses, one folder per level. The app downloads each
 
 `ai-ml-003-1.mp4` is lesson 3, part 1. The lesson titles and lengths are in the video-app's `assets/courses/courses.json`.
 
-`ai-ml-003-hands-on.ipynb` is lesson 3's hands-on notebook. Learners download it in the app to run on a laptop.
+`ai-ml-003-hands-on.ipynb` is lesson 3's hands-on notebook, ending with the solutions to its tasks, and `ai-ml-003-solutions.mp4` is the video that works through those solutions. Learners download both in the app.
